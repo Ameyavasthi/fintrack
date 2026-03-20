@@ -31,9 +31,6 @@ Track expenses · Manage budgets · Visualize spending · Get smart insights —
 
 </div>
 
-> [!NOTE]
-> **Before publishing:** Record a GIF and save to `.github/demo.gif`. Recommended tools: [ScreenToGif](https://www.screentogif.com/) (Windows) · [Kap](https://getkap.co/) (Mac) · [Peek](https://github.com/phw/peek) (Linux). Aim for 30–45 seconds covering the interactions below.
-
 **What to show in the demo:**
 - ➕ Adding an expense using keyboard only (`Enter` to submit, no mouse)
 - 🗑️ Instant delete → **Undo** toast → clicking Undo restores the expense
